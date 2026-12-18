@@ -1,26 +1,27 @@
-import React, { Component } from 'react'
-import axios from 'axios'
-import './home.css'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import AdditionalForm from '../forms/additional/additional-form.js'
-import FormulaForm from '../forms/formula/formula-form.js'
-import CifSearchForm from '../forms/cif-search/cif-search-form.js'
-import LatticeForm from '../forms/lattice/lattice-form.js'
-import JournalForm from '../forms/journal/journal-form.js'
-import FiltersForm from '../forms/filters/filters-form.js'
-import { faArrowsRotate, faAtom, faBook, faCube, faEllipsis, faFile, faFilter, faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons'
-import PERIODIC_TABLE_DATA from '../constants/periodic-table.js'
-import processing from './processing.svg'
-import TEXT_MAP from './translation-map.js'
+import React, { Component } from 'react';
+import axios from 'axios';
+import './home.css';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import AdditionalForm from '../forms/additional/additional-form.js';
+import FormulaForm from '../forms/formula/formula-form.js';
+import CifSearchForm from '../forms/cif-search/cif-search-form.js';
+import LatticeForm from '../forms/lattice/lattice-form.js';
+import JournalForm from '../forms/journal/journal-form.js';
+import FiltersForm from '../forms/filters/filters-form.js';
+import { faArrowsRotate, faAtom, faBook, faCube, faEllipsis, faFile, faFilter, faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';
+import PERIODIC_TABLE_DATA from '../constants/periodic-table.js';
+import processing from './processing.svg';
+import TEXT_MAP from './translation-map.js';
 
 class Home extends Component {
     constructor(props) {
         super(props);
         this.codPath = 'https://www.crystallography.net/cod';
         this.corsDomain = 'https://corsproxy.io';
-        this.language = window?.localStorage?.getItem("language-used") || 'en';
+        this.apiKey = '1500d9f7';
+        this.language = (window.localStorage && window.localStorage.getItem("language-used")) || 'en';
         this.textUsed = TEXT_MAP[this.language];
-        const cifModeEnabled = window?.localStorage?.getItem("cif-mode") === '1';
+        const cifModeEnabled = (window.localStorage && window.localStorage.getItem("cif-mode")) === '1';
         this.state = {
             cifMode: cifModeEnabled,
             download: {
@@ -204,7 +205,7 @@ class Home extends Component {
                 getUrl = this.constructDirectCifUrl(payload?.cif?.value);
             } else {
                 const results = this.codPath + '/result?' + this.constructQueryString(payload) + '&format=json';
-                getUrl = this.corsDomain + '/?' + encodeURIComponent(results);
+                getUrl = this.corsDomain + '/?key=' + this.apiKey + '&url=' + encodeURIComponent(results);
             }
             axios.get(getUrl)
             .then((response) => {
@@ -513,7 +514,7 @@ class Home extends Component {
         const filteredElementSymbols = [];
         splitFormula.forEach((fragment) => {
             if (!fragment.match(/^[A-Za-z]+(\d+)?$/i)) {
-                isHill = false;
+                isHill = false;alert('a');
             } else {
                 extractedElementSymbol = fragment.replace(/\d+$/, '');
                 elementMatches = 0;
