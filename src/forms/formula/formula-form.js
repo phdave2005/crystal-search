@@ -1,12 +1,12 @@
-import './formula-form.css'
-import '../form.css'
-import LabelElement from '../../elements/label/label-element.js'
-import PERIODIC_TABLE_DATA from '../../constants/periodic-table.js'
-import TEXT_MAP from './translation-map.js'
+import './formula-form.css';
+import '../form.css';
+import LabelElement from '../../elements/label/label-element.js';
+import PERIODIC_TABLE_DATA from '../../constants/periodic-table.js';
+import TEXT_MAP from './translation-map.js';
 
 function createElementsDropdown(language) {
     const families = PERIODIC_TABLE_DATA.ELEMENT_FAMILIES[language];
-    const len = families.length
+    const len = families.length;
     let opts = [],
         i = 0,
         generateOptions = (familyIndex) => {
@@ -32,7 +32,7 @@ function FormulaForm(props) {
 	return (
 		<section id="formula-section" className={props.class} data-testid="formula">
 		<div className="flex-field">
-			<input id="formula" className="field" type="text" data-validations="chemicalFormula" data-search-category="payload" />
+			<input id="formula" className="field" type="text" data-validations="chemicalFormula" data-search-category="payload" placeholder={textUsed.placeholders.hillFormula}  />
 			<LabelElement labelFor={'formula'} language={props.language} text={textUsed.labels.chemicalFormula} tooltip={'chemicalFormula'} />
 		</div>
 		<div className="flex-field">

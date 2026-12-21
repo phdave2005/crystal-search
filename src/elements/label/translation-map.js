@@ -10,7 +10,7 @@ export const TEXT_MAP = {
     },
     en: {
         tooltipContent: {
-            chemicalFormula: 'Use Hill notation',
+            chemicalFormula: 'Use <a href="cssburner.com">Hill</a> notation',
             filenameModifier: 'Downloaded file name for search results will have format: data_{Modifikator}_{date}.json',
             idSet: 'Digits (can be comma-separated) or wildcard (%) all allowed',
             multiselectTips: 'Please see help section for resources on how to use a multi-select dropdown',

@@ -1,9 +1,9 @@
-import { Tooltip } from 'react-tooltip'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faCircleQuestion } from '@fortawesome/free-solid-svg-icons'
-import { faTimes } from '@fortawesome/free-solid-svg-icons'
-import './label-element.css'
-import TEXT_MAP from './translation-map.js'
+import { Tooltip } from 'react-tooltip';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faCircleQuestion } from '@fortawesome/free-solid-svg-icons';
+import { faTimes } from '@fortawesome/free-solid-svg-icons';
+import './label-element.css';
+import TEXT_MAP from './translation-map.js';
 
 function LabelElement(props) {
     const tooltipId = props.tooltip || 'no-tooltip';

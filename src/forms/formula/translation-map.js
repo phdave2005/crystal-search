@@ -7,6 +7,9 @@ export const TEXT_MAP = {
             minimumDistinct: 'Minimale unterschiedliche Elemente',
             maximumDistinct: 'Maximal unterschiedliche Elemente'
         },
+        placeholders: {
+            hillFormula: 'z. B. C6 H5 Cl oder C28 H40 Au P'
+        },
         selectDefault: 'Wählen'
     },
     en: {
@@ -16,6 +19,9 @@ export const TEXT_MAP = {
             elementsAbsent: 'Elements absent',
             minimumDistinct: 'Minimum distinct elements',
             maximumDistinct: 'Maximum distinct elements'
+        },
+        placeholders: {
+            hillFormula: 'e.g. C6 H5 Cl or C28 H40 Au P'
         },
         selectDefault: 'Select'
     },
@@ -27,6 +33,9 @@ export const TEXT_MAP = {
             minimumDistinct: 'Elementos distintos mínimos',
             maximumDistinct: 'Elementos distintos máximos'
         },
+        placeholders: {
+            hillFormula: 'p. ej., C6 H5 Cl o C28 H40 Au P'
+        },
         selectDefault: 'Seleccionar'
     },
     fr: {
@@ -36,6 +45,9 @@ export const TEXT_MAP = {
             elementsAbsent: 'Éléments absents',
             minimumDistinct: 'Minimum d\'éléments distincts',
             maximumDistinct: 'Maximum d\'éléments distincts'
+        },
+        placeholders: {
+            hillFormula: 'par ex. C6 H5 Cl ou C28 H40 Au P'
         },
         selectDefault: 'Sélectionner'
     },
@@ -47,6 +59,9 @@ export const TEXT_MAP = {
             minimumDistinct: 'Minimo elementi distinti',
             maximumDistinct: 'Massimo elementi distinti'
         },
+        placeholders: {
+            hillFormula: 'par ex. C6 H5 Cl ou C28 H40 Au P'
+        },
         selectDefault: 'Selezionare'
     },
     ru: {
@@ -56,6 +71,9 @@ export const TEXT_MAP = {
             elementsAbsent: 'Элементы отсутствуют',
             minimumDistinct: 'Минимум различных элементов',
             maximumDistinct: 'Максимум различных элементов'
+        },
+        placeholders: {
+            hillFormula: 'напр. C6 H5 Cl или C28 H40 Au P'
         },
         selectDefault: 'Выбирать'
     }
