@@ -1,16 +1,16 @@
-import React, { useState } from 'react'
-import { BrowserRouter, Link, Routes, Route } from 'react-router-dom'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faXTwitter } from '@fortawesome/free-brands-svg-icons'
-import Home from './home/home.js'
-import Help from './help/help.js'
-import About from './about/about.js'
-import NotFound from './not-found/not-found.js'
-import HelpIcon from './elements/help-icon/help-icon.js'
-import Settings from './settings/user-settings.js'
-import SettingsToggle from './elements/settings/settings-toggle.js'
-import logo from './logo.svg'
-import svgA from './magnified-a.svg'
+import React, { useState } from 'react';
+import { BrowserRouter, Link, Routes, Route } from 'react-router-dom';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faXTwitter } from '@fortawesome/free-brands-svg-icons';
+import Home from './home/home.js';
+import Help from './help/help.js';
+import About from './about/about.js';
+import NotFound from './not-found/not-found.js';
+import HelpIcon from './elements/help-icon/help-icon.js';
+import Settings from './settings/user-settings.js';
+import SettingsToggle from './elements/settings/settings-toggle.js';
+import logo from './logo.svg';
+import svgA from './magnified-a.svg';
 
 const App = () => {
     const textMap = {
@@ -35,14 +35,16 @@ const App = () => {
             aboutCod: 'Di COD'
         },
         ru: {
-            about: 'О Дэвиде',
-            aboutCod: 'О COD'
+            about: 'O Дэвиде',
+            aboutCod: 'O COD'
         }
     };
-    const language =  window?.localStorage?.getItem("language-used") || 'en';
-    const [state, setState] = useState({
-        about: textMap[language].about,
-        aboutCod: textMap[language].aboutCod
+    const language = (window.localStorage && window.localStorage.getItem("language-used")) || 'en';
+    const [settingsLanguage, setSettingsLanguage] = useState(language);
+    const usedLanguage = settingsLanguage || language;
+    const [state] = useState({
+        about: textMap[usedLanguage].about,
+        aboutCod: textMap[usedLanguage].aboutCod
     });
     return (
         <BrowserRouter>
@@ -51,9 +53,7 @@ const App = () => {
                     <div className="ML4">
                         <h1 className="M0 P0">
                             <span>Crysta<img src={logo} className="App-logo" alt="logo" />
-                                <span className="ML-10">Se<img src={svgA} className="svg-a" alt="logo" />
-                                    <span className="ML-7">r</span>
-                                ch</span>
+                                <span className="ML-10">Se<img src={svgA} className="svg-a" alt="logo" /><span className="ML-7">r</span>ch</span>
                             </span>
                         </h1>
                     </div>
@@ -65,7 +65,7 @@ const App = () => {
                 <Routes>
                     <Route path="/crystal-search" element={<Home />} />
                     <Route path="/crystal-search/help" element={<Help />} />
-                    <Route path="/crystal-search/settings" element={<Settings />} />
+                    <Route path="/crystal-search/settings" element={<Settings setSettingsLanguage={setSettingsLanguage} />} />
                     <Route path="/crystal-search/about" element={<About />} />
                     <Route path="/crystal-search/*" element={<NotFound />} />
                 </Routes>

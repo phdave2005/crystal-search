@@ -1,12 +1,12 @@
-import React, { Component } from 'react'
-import './user-settings.css'
+import React, { Component } from 'react';
+import './user-settings.css';
 import '../App.css';
-import LANGUAGE_INFO from './translation-map.js'
-import LabelElement from '../elements/label/label-element.js'
-import Switch from 'react-switch'
+import LANGUAGE_INFO from './translation-map.js';
+import LabelElement from '../elements/label/label-element.js';
+import Switch from 'react-switch';
 
 class Settings extends Component {
-    constructor() {
+    constructor({setSettingsLanguage}) {
         super();
         this.languageUsed = 'en';
         this.state = {
@@ -35,8 +35,9 @@ class Settings extends Component {
                     text: ''
                 }
             }
-        }
+        };
         this.handleChange = this.handleChange.bind(this);
+        this.setLanguage = setSettingsLanguage;
     }
 
     componentDidMount() {
@@ -103,7 +104,7 @@ class Settings extends Component {
         let i, val, storageJSONFinal,
             textUsed = LANGUAGE_INFO.TEXT_MAP[this.languageUsed];
         for(i in set) {
-            if (set[i]?.nodeName) {
+            if (set[i] && set[i].nodeName) {
                 val = set[i].value;
                 if (set[i].type === 'checkbox') {
                     val = set[i].checked ? 1 : 0;
@@ -112,6 +113,7 @@ class Settings extends Component {
                 if (set[i].id === 'language-used') {
                     this.languageUsed = set[i].value;
                     this.setSettingsState();
+                    this.setLanguage(set[i].value);
                     let elem = document.getElementById("about");
                     if (!!elem) {
                         elem.innerHTML = LANGUAGE_INFO.TEXT_MAP[this.languageUsed].about.dvp;
@@ -153,7 +155,10 @@ class Settings extends Component {
         let options = [],
             i = 0;
         for(; i < len; i++) {
-            options.push(<option key={'l' + i} value={src[i].value}>{src[i].label}</option>);
+            const value = src[i].value;
+            const label = src[i].label;
+            const key = 'l' + i;
+            options.push(<option key={key} value={value}>{label}</option>);
         }
         return options;
     }

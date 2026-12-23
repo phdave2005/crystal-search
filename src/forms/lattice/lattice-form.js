@@ -1,9 +1,9 @@
-import React, { useState } from 'react'
-import './lattice-form.css'
-import '../form.css'
-import LabelElement from '../../elements/label/label-element.js'
-import SPACE_GROUP_DATA from '../../constants/space-groups.js'
-import TEXT_MAP from './translation-map.js'
+import React, { useState } from 'react';
+import './lattice-form.css';
+import '../form.css';
+import LabelElement from '../../elements/label/label-element.js';
+import SPACE_GROUP_DATA from '../../constants/space-groups.js';
+import TEXT_MAP from './translation-map.js';
 
 function createSpaceGroupOptions(language) {
     const latticeMap = SPACE_GROUP_DATA.BRAVAIS_LATTICE_MAP[language];
