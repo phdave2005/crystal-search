@@ -23,7 +23,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Verfügbare Sprachen (Stand Dezember 2023) sind Englisch, Spanisch, Französisch, Deutsch, Russisch und Italienisch. Dies kann in den <a href="/crystal-search/settings" rel="noreferrer">Einstellungen</a> geändert werden.'
+                        text: 'Verfügbare Sprachen (Stand Dezember 2023) sind Englisch, Spanisch, Französisch, Deutsch, Russisch und Italienisch. Dies kann in den Einstellungen geändert werden.'
                     }
                 ]
             },
@@ -70,7 +70,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Available languages (as of December 2023) are English, Spanish, French, German, Russian, and Italian. This can be changed in <a href="/crystal-search/settings" rel="noreferrer">Settings</a>.'
+                        text: 'Available languages (as of December 2023) are English, Spanish, French, German, Russian, and Italian. This can be changed in Settings.'
                     }
                 ]
             },
@@ -117,7 +117,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Los idiomas disponsibles (a diciembre de 2023) son inglés, español, francés, aleman, ruso, e italiano. Esto se peude cambiar en <a href="/crystal-search/settings" rel="noreferrer">Configuración</a>.'
+                        text: 'Los idiomas disponsibles (a diciembre de 2023) son inglés, español, francés, aleman, ruso, e italiano. Esto se peude cambiar en Configuración.'
                     }
                 ]
             },
@@ -164,7 +164,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Les langues disponsibles (à partir décembre 2023) sont l\'anglais, l\'espagnol, le français, allemand, russe, et l\'italian. Cela peut être modifié dans les <a href="/crystal-search/settings" rel="noreferrer">Paramètres</a>.'
+                        text: 'Les langues disponsibles (à partir décembre 2023) sont l\'anglais, l\'espagnol, le français, allemand, russe, et l\'italian. Cela peut être modifié dans les Paramètres.'
                     }
                 ]
             },
@@ -211,7 +211,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Le lingue disponibili (a dicembre 2023) sono inglese, spagnolo, francese, tedesco, russo, e italiano. Questo può essere modificato in <a href="/crystal-search/settings" rel="noreferrer">Impostazioni</a>.'
+                        text: 'Le lingue disponibili (a dicembre 2023) sono inglese, spagnolo, francese, tedesco, russo, e italiano. Questo può essere modificato in Impostazioni.'
                     }
                 ]
             },
@@ -258,7 +258,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Доступные языки (по состоянию на декабрь 2023 г.): английский, испанский, французский, немецкий, русский и итальянский. Это можно изменить в <a href="/crystal-search/settings" rel="noreferrer">настройках</a>.'
+                        text: 'Доступные языки (по состоянию на декабрь 2023 г.): английский, испанский, французский, немецкий, русский и итальянский. Это можно изменить в настройках.'
                     }
                 ]
             },

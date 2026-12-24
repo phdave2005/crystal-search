@@ -1,7 +1,10 @@
 import React, { Component } from 'react';
+import { Link } from 'react-router-dom';
 import './help.css';
 import '../App.css';
 import TEXT_MAP from './translation-map.js';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faLink } from '@fortawesome/free-solid-svg-icons';
 
 class Help extends Component {
     constructor() {
@@ -26,6 +29,7 @@ class Help extends Component {
     }
 
     render() {
+        const lastContentIndex = this.state.text.sections.usageTips.content.length - 1;
         return (
             <main id="help">
                 <section className="main-wrapper">
@@ -35,7 +39,16 @@ class Help extends Component {
                     {
                         this.state.text.sections.usageTips.content.map(content => {
                             return (
-                                <li key={'c' + content.id} dangerouslySetInnerHTML={{__html: content.text}}></li>
+                                content.id === lastContentIndex ?
+                                <li key={'c' + content.id}>
+                                    <span dangerouslySetInnerHTML={{__html: content.text}}></span>
+                                    <Link to="/crystal-search/settings">
+                                        <FontAwesomeIcon icon={faLink} className="ML4" />
+                                    </Link>
+                                </li> :
+                                <li key={'c' + content.id}>
+                                    <span dangerouslySetInnerHTML={{__html: content.text}}></span>
+                                </li>
                             );
                         })
                     }
