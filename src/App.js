@@ -57,7 +57,7 @@ const App = () => {
                             </span>
                         </h1>
                     </div>
-                    <div className="action-container MR4">
+                    <div className="action-container align-items-center MR4">
                         <HelpIcon />
                         <SettingsToggle />
                     </div>
@@ -69,11 +69,11 @@ const App = () => {
                     <Route path="/crystal-search/about" element={<About />} />
                     <Route path="/crystal-search/*" element={<NotFound />} />
                 </Routes>
-                <footer className="flex-align-center">
+                <footer className="align-items-center">
                     <span className="ML4">
                         <a href="https://twitter.com/phdave2005?ref_src=twsrc%5Etfw" target="_blank" rel="noreferrer"><FontAwesomeIcon icon={faXTwitter} /></a>
                     </span>
-                    <span>&copy;{new Date().getFullYear()} <a href="https://phdave.com" target="_blank" rel="noreferrer">PhDave LLC</a></span>
+                    <span>&copy;{new Date().getFullYear()} <a href="https://cssburner.com" target="_blank" rel="noreferrer">PhDave LLC</a></span>
                     <span>
                         <a id="about-cod" href="https://www.crystallography.net/cod/" target="_blank" rel="noreferrer">{state.aboutCod}</a>
                     </span>

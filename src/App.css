@@ -9,7 +9,7 @@ body, html, #root, .App {
 	flex-direction: column;
 }
 
-.flex-align-center {
+.align-items-center {
   	align-items: center
 }
 
@@ -27,15 +27,14 @@ header, footer {
 
 .action-container {
 	display: flex;
-	gap: 8px
-}
-
-.action-container .action-icon {
-	font-size: 24px;
-	transition: 700ms;
-	cursor: pointer;
-	color: #fff!important;
-	margin-top: 2px
+	gap: 8px;
+	height: 100%;
+	& .action-icon {
+		font-size: 24px;
+		transition: 700ms;
+		cursor: pointer;
+		color: #fff!important
+	}
 }
 
 .action-container .action-icon:hover, button:hover {
@@ -72,25 +71,21 @@ button {
 	padding: 12px;
 	font-size: 16px;
 	cursor: pointer;
-	max-width: 200px
-}
-
-button.warning {
-	background: #ffc107
-}
-
-button.primary {
-	background: #0d6efd;
-	color: #fff
-}
-
-button.secondary {
-	background: #6c757d;
-	color: #fff
-}
-
-button span {
-	margin-left: 4px
+	max-width: 200px;
+	&.warning {
+		background: #ffc107;
+	}
+	&.primary {
+		background: #0d6efd;
+		color: #fff
+	}
+	&.secondary {
+		background: #6c757d;
+		color: #fff
+	}
+	& span {
+		margin-left: 4px
+	}
 }
 
 h1 {
@@ -98,13 +93,15 @@ h1 {
 }
 
 @media (max-width: 600px) {
-	header h1 {
-		transform: scale(calc(5/6));
-		margin-left: -24px!important;
-		margin-top: -2px!important
-	}
-	header a {
-		transform: scale(calc(5/6))
+	header {
+		& h1 {
+			transform: scale(calc(5/6));
+			margin-left: -24px!important;
+			margin-top: -2px!important;
+		}
+		& a {
+			transform: scale(calc(5/6))
+		}
 	}
 	h1 .svg-a {
 		left: -1px
@@ -118,12 +115,11 @@ h1 {
 .main-wrapper {
 	max-width: 1000px;
 	margin: auto;
-	padding: 8px
-}
-
-.main-wrapper h2 {
-	font-size: 28px;
-	margin-block-start: 0
+	padding: 8px;
+	& h2 {
+		font-size: 28px;
+		margin-block-start: 0
+	}
 }
 
 .M0 {

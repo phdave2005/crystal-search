@@ -32,7 +32,7 @@ export const TEXT_MAP = {
                 content: [
                     {
                         id: 0,
-                        text: '<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Hill-Notation</a> für chemische Formeln'
+                        text: '<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Hill-Schreibweise</a> für chemische Formeln'
                     },
                     {
                         id: 1,
@@ -70,7 +70,7 @@ export const TEXT_MAP = {
                     },
                     {
                         id: 4,
-                        text: 'Available languages (as of December 2023) are English, Spanish, Frenchh, German, Russian, and Italian. This can be changed in Settings.'
+                        text: 'Available languages (as of December 2023) are English, Spanish, French, German, Russian, and Italian. This can be changed in Settings.'
                     }
                 ]
             },
@@ -173,7 +173,7 @@ export const TEXT_MAP = {
                 content: [
                     {
                         id: 0,
-                        text: '<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Notation Hill</a> pour les formules chimiques'
+                        text: '<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Notation de Hill</a> pour les formules chimiques'
                     },
                     {
                         id: 1,
@@ -267,7 +267,7 @@ export const TEXT_MAP = {
                 content: [
                     {
                         id: 0,
-                        text: '<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Обозначение Хилла</a> для химических формул'
+                        text: '<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Нотация Хилла</a> для химических формул'
                     },
                     {
                         id: 1,

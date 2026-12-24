@@ -1,7 +1,7 @@
 export const TEXT_MAP = {
     de: {
         labels: {
-            chemicalFormula: 'Chemische Formel',
+            chemicalFormula: 'Chemische Formel (<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Hill-Schreibweise</a>)',
             elementsPresent: 'Elemente vorhanden',
             elementsAbsent: 'Elemente fehlen',
             minimumDistinct: 'Minimale unterschiedliche Elemente',
@@ -14,7 +14,7 @@ export const TEXT_MAP = {
     },
     en: {
         labels: {
-            chemicalFormula: 'Chemical formula',
+            chemicalFormula: 'Chemical formula (<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Hill notation</a>)',
             elementsPresent: 'Elements present',
             elementsAbsent: 'Elements absent',
             minimumDistinct: 'Minimum distinct elements',
@@ -27,7 +27,7 @@ export const TEXT_MAP = {
     },
     es: {
         labels: {
-            chemicalFormula: 'Fórmula química',
+            chemicalFormula: 'Fórmula química (<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Notación Hill</a>)',
             elementsPresent: 'Elementos presentes',
             elementsAbsent: 'Elementos ausentes',
             minimumDistinct: 'Elementos distintos mínimos',
@@ -40,7 +40,7 @@ export const TEXT_MAP = {
     },
     fr: {
         labels: {
-            chemicalFormula: 'Formule chimique',
+            chemicalFormula: 'Formule chimique (<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Notation de Hill</a>)',
             elementsPresent: 'Éléments présents',
             elementsAbsent: 'Éléments absents',
             minimumDistinct: 'Minimum d\'éléments distincts',
@@ -53,7 +53,7 @@ export const TEXT_MAP = {
     },
     it: {
         labels: {
-            chemicalFormula: 'Formula chimica',
+            chemicalFormula: 'Formula chimica (<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Notazione di Hill</a>)',
             elementsPresent: 'Elementi presenti',
             elementsAbsent: 'Elementi assenti',
             minimumDistinct: 'Minimo elementi distinti',
@@ -66,7 +66,7 @@ export const TEXT_MAP = {
     },
     ru: {
         labels: {
-            chemicalFormula: 'Химическая формула',
+            chemicalFormula: 'Химическая формула (<a href="https://en.wikipedia.org/wiki/Chemical_formula#:~:text=The%20Hill%20system%20(or%20Hill,of%20all%20other%20chemical%20elements" target="_blank" rel="noreferrer">Нотация Хилла</a>)',
             elementsPresent: 'Элементы присутствуют',
             elementsAbsent: 'Элементы отсутствуют',
             minimumDistinct: 'Минимум различных элементов',
