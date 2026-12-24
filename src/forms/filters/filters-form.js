@@ -1,16 +1,19 @@
-import './filters-form.css'
-import '../form.css'
-import LabelElement from '../../elements/label/label-element.js'
-import NAMED_COLORS from '../../constants/named-colors.js'
-import RADIATION_TYPES from '../../constants/radiation-types.js'
-import TEXT_MAP from './translation-map.js'
+import './filters-form.css';
+import '../form.css';
+import LabelElement from '../../elements/label/label-element.js';
+import NAMED_COLORS from '../../constants/named-colors.js';
+import RADIATION_TYPES from '../../constants/radiation-types.js';
+import TEXT_MAP from './translation-map.js';
 
 function createOptions(src, prepend) {
     const len = src.length;
-    let options = [],
-        i = 0;
+    const options = [];
+    let i = 0;
     for(; i < len; i++) {
-        options.push(<option key={prepend + i} value={src[i].value}>{src[i].label}</option>);
+        const value = src[i].value;
+        const label = src[i].label;
+        const key = prepend + i;
+        options.push(<option key={key} value={value}>{label}</option>);
 	}
 	return options;
 }

@@ -1,12 +1,12 @@
-import './journal-form.css'
-import '../form.css'
-import LabelElement from '../../elements/label/label-element.js'
-import TEXT_MAP from './translation-map.js'
+import './journal-form.css';
+import '../form.css';
+import LabelElement from '../../elements/label/label-element.js';
+import TEXT_MAP from './translation-map.js';
 
 function createOptions() {
     const year = new Date().getFullYear();
-    let options = [],
-        i = 1900;
+    const options = [];
+    let i = 1900;
     for(; i <= year; i++) {
         options.push(<option key={'y' + i} value={i}>{i}</option>);
 	}

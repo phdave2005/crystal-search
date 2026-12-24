@@ -9,8 +9,8 @@ import NotFound from './not-found/not-found.js';
 import HelpIcon from './elements/help-icon/help-icon.js';
 import Settings from './settings/user-settings.js';
 import SettingsToggle from './elements/settings/settings-toggle.js';
-import logo from './logo.svg';
-import svgA from './magnified-a.svg';
+import logo from './assets/logo.svg';
+import svgA from './assets/magnified-a.svg';
 
 const App = () => {
     const textMap = {

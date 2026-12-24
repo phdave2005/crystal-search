@@ -16,7 +16,9 @@ function createElementsDropdown(language) {
                 options = [];
             for(; j < elementsLength; j++) {
                 if (elements[j].family === familyIndex) {
-                    options.push(<option key={j} value={elements[j].symbol} dangerouslySetInnerHTML={{__html: elements[j].label}}></option>);
+					const symbol = elements[j].symbol;
+					const label = elements[j].label;
+                    options.push(<option key={j} value={symbol} dangerouslySetInnerHTML={{__html: label}}></option>);
                 }
             }
 			return options;

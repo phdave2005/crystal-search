@@ -1,13 +1,13 @@
-import React, { Component } from 'react'
-import './not-found.css'
-import '../App.css'
-import logo from '../logo.svg'
-import TEXT_MAP from './translation-map.js'
+import React, { Component } from 'react';
+import './not-found.css';
+import '../App.css';
+import logo from '../assets/logo.svg';
+import TEXT_MAP from './translation-map.js';
 
 class NotFound extends Component {
   	constructor() {
 		super();
-		const languageUsed = window?.localStorage?.getItem("language-used") || 'en';
+		const languageUsed = (window.localStorage && window.localStorage.getItem("language-used")) || 'en';
 		const textUsed = TEXT_MAP[languageUsed];
 		this.state = {
 			text: {

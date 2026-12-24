@@ -1,13 +1,13 @@
-import React, { Component } from 'react'
-import './about.css'
-import '../App.css'
-import dvp from './dvp_photo.jpg'
-import TEXT_MAP from './translation-map.js'
+import React, { Component } from 'react';
+import './about.css';
+import '../App.css';
+import dvp from '../assets/dvp_photo.jpg';
+import TEXT_MAP from './translation-map.js';
 
 class About extends Component {
   	constructor() {
 		super();
-		const languageUsed = window?.localStorage?.getItem("language-used") || 'en';
+		const languageUsed = (window.localStorage && window.localStorage.getItem("language-used")) || 'en';
 		const textUsed = TEXT_MAP[languageUsed];
 		this.state = {
 			text: {
