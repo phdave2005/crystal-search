@@ -186,6 +186,10 @@ class Home extends Component {
         return parameters.join("&");
     };
 
+    constructUrlPath() {
+        return this.corsDomain + '/?key=' + this.apiKey + '&url=';
+    }
+
     isLocalhost() {
         return document.URL.indexOf("localhost") !== -1;
     }
@@ -205,7 +209,7 @@ class Home extends Component {
                 getUrl = this.constructDirectCifUrl(payload?.cif?.value);
             } else {
                 const results = this.codPath + '/result?' + this.constructQueryString(payload) + '&format=json';
-                getUrl = this.corsDomain + '/?key=' + this.apiKey + '&url=' + encodeURIComponent(results);
+                getUrl = this.constructUrlPath() + encodeURIComponent(results);
             }
             axios.get(getUrl)
             .then((response) => {
@@ -295,7 +299,7 @@ class Home extends Component {
 
     constructDirectCifUrl(cifId) {
         const url = this.codPath + '/' + cifId + '.cif';
-        return this.corsDomain + '/?' + encodeURIComponent(url);
+        return this.constructUrlPath() + encodeURIComponent(url);
     }
 
     async processAdvancedFilters(data, filters) {
