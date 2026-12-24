@@ -518,7 +518,7 @@ class Home extends Component {
         const filteredElementSymbols = [];
         splitFormula.forEach((fragment) => {
             if (!fragment.match(/^[A-Za-z]+(\d+)?$/i)) {
-                isHill = false;alert('a');
+                isHill = false;
             } else {
                 extractedElementSymbol = fragment.replace(/\d+$/, '');
                 elementMatches = 0;
